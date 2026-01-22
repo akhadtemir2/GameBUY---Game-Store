@@ -14,33 +14,54 @@ GameBuy is a Django project for buying games online. Users can register, log in,
 - <b>DataBase ORM</b>
 
 
-<h2>Program walk-through:</h2>
+<h2>Program Walk-through</h2>
+
 
 <p align="center">
-Launch the utility: <br/>
-<img src="https://i.imgur.com/62TgaWL.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
-<br />
-<br />
-Select the disk:  <br/>
-<img src="https://i.imgur.com/tcTyMUE.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
-<br />
-<br />
-Enter the number of passes: <br/>
-<img src="https://i.imgur.com/nCIbXbg.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
-<br />
-<br />
-Confirm your selection:  <br/>
-<img src="https://i.imgur.com/cdFHBiU.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
-<br />
-<br />
-Wait for process to complete (may take some time):  <br/>
-<img src="https://i.imgur.com/JL945Ga.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
-<br />
-<br />
-Sanitization complete:  <br/>
-<img src="https://i.imgur.com/K71yaM2.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
-<br />
-<br />
-Observe the wiped disk:  <br/>
-<img src="https://i.imgur.com/AeZkvFQ.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<b>The Main Page</b><br/><br/>
+<img src="https://i.ibb.co.com/60Qv2g3W/allgames.png" alt="Step 1" width="80%" height="auto"/><br/><br/>
+There are game cards. We have approximately 20 of them
 </p>
+
+<br></br>
+<p align="center">
+<b>[Краткое название шага]</b><br/><br/>
+<img src="https://i.imgur.com/tcTyMUE.png" alt="Step 2" width="80%" height="auto"/><br/><br/>
+[Небольшое пояснение, что пользователь делает здесь]
+</p>
+
+<br></br>
+<p align="center">
+<b>[Краткое название шага]</b><br/><br/>
+<img src="https://i.imgur.com/nCIbXbg.png" alt="Step 3" width="80%" height="auto"/><br/><br/>
+[Описание того, что вводится или выбирается на этом шаге]
+</p>
+
+<br></br>
+<p align="center">
+<b>[Краткое название шага]</b><br/><br/>
+<img src="https://i.imgur.com/cdFHBiU.png" alt="Step 4" width="80%" height="auto"/><br/><br/>
+[Пояснение о подтверждении выбора пользователем]
+</p>
+
+<br></br>
+<p align="center">
+<b>[Краткое название шага]</b><br/><br/>
+<img src="https://i.imgur.com/JL945Ga.png" alt="Step 5" width="80%" height="auto"/><br/><br/>
+[Пояснение: ожидание завершения процесса, сколько времени занимает]
+</p>
+
+<br></br>
+<p align="center">
+<b>[Краткое название шага]</b><br/><br/>
+<img src="https://i.imgur.com/K71yaM2.png" alt="Step 6" width="80%" height="auto"/><br/><br/>
+[Пояснение: процесс завершен, что видит пользователь]
+</p>
+
+<!-- Шаг 7 -->
+<p align="center">
+<b>[Краткое название шага]</b><br/><br/>
+<img src="https://i.imgur.com/AeZkvFQ.png" alt="Step 7" width="80%" height="auto"/><br/><br/>
+[Описание: результат на диске, что изменилось]
+</p>
+
