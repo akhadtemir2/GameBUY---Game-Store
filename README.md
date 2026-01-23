@@ -25,29 +25,29 @@ There are game cards. We have approximately 20 of them
 
 <br></br>
 <p align="center">
-<b>[Краткое название шага]</b><br/><br/>
-<img src="https://i.imgur.com/tcTyMUE.png" alt="Step 2" width="80%" height="auto"/><br/><br/>
-[Небольшое пояснение, что пользователь делает здесь]
+<b>Detail page</b><br/><br/>
+<img src="https://i.ibb.co.com/DDC3fs4P/detail-page.png" alt="Step 2" width="80%" height="auto"/><br/><br/>
+Every game-card has own detail page.And there is button that stores the game in basket page.User has to registered first to send the game to basket.
+</p>
+
+<br></br>
+<p align="center">
+<b>Basket page</b><br/><br/>
+<img src="https://i.ibb.co.com/T5DQXFz/basket2.png" alt="Step 3" width="80%" height="auto"/><br/><br/>
+After we succesfully registered, we can add our games which we want to buy, and its automatically appears in basket, In Basket we can add many games, and system calculates overall price.
+</p>
+
+<br></br>
+<p align="center">
+<b>Payment</b><br/><br/>
+<img src="https://i.ibb.co.com/HfgbW5Wq/payment.png" alt="Step 4" width="80%" height="auto"/><br/><br/>
+As I said before system callculates overall price. Then user pays for products
 </p>
 
 <br></br>
 <p align="center">
 <b>[Краткое название шага]</b><br/><br/>
-<img src="https://i.imgur.com/nCIbXbg.png" alt="Step 3" width="80%" height="auto"/><br/><br/>
-[Описание того, что вводится или выбирается на этом шаге]
-</p>
-
-<br></br>
-<p align="center">
-<b>[Краткое название шага]</b><br/><br/>
-<img src="https://i.imgur.com/cdFHBiU.png" alt="Step 4" width="80%" height="auto"/><br/><br/>
-[Пояснение о подтверждении выбора пользователем]
-</p>
-
-<br></br>
-<p align="center">
-<b>[Краткое название шага]</b><br/><br/>
-<img src="https://i.imgur.com/JL945Ga.png" alt="Step 5" width="80%" height="auto"/><br/><br/>
+<img src="https://i.ibb.co.com/qMdxHfrp/profile.png" alt="Step 5" width="80%" height="auto"/><br/><br/>
 [Пояснение: ожидание завершения процесса, сколько времени занимает]
 </p>
 
