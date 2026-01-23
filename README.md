@@ -64,5 +64,9 @@ There are all purchase history of user all the time
 <img src="assets/orders.png" alt="Step 7" width="80%" height="auto"/><br/><br/>
 After purchasing products, appears order page that shows us quantity and price of products
 </p>
+
 <br></br>
-<h4>You can find other screenshots in  [assets](assets) folder</h4>
+<h2 align="center">
+ <a href="https://github.com/akhadtemir2/GameBUY---Game-Store/tree/main/assets">VIEW ALL SCREENSHOTS</a>
+</h2>
+
