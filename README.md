@@ -34,7 +34,7 @@ Every game-card has own detail page.And there is button that stores the game in 
 <p align="center">
 <b>Basket page</b><br/><br/>
 <img src="https://i.ibb.co.com/T5DQXFz/basket2.png" alt="Step 3" width="80%" height="auto"/><br/><br/>
-After we succesfully registered, we can add our games which we want to buy, and its automatically appears in basket, In Basket we can add many games, and system calculates overall price.
+After we succesfully registered, we can add our games which we want to buy, and its automatically appears in basket, In Basket we can add and delete many games, and system calculates overall price.
 </p>
 
 <br></br>
@@ -46,16 +46,16 @@ As I said before system callculates overall price. Then user pays for products
 
 <br></br>
 <p align="center">
-<b>[Краткое название шага]</b><br/><br/>
-<img src="https://i.ibb.co.com/qMdxHfrp/profile.png" alt="Step 5" width="80%" height="auto"/><br/><br/>
-[Пояснение: ожидание завершения процесса, сколько времени занимает]
+<b>Settings Page</b><br/><br/>
+<img src="assets/profile.png" alt="Step 5" width="80%" height="auto"/><br/><br/>
+User can change own info in settings
 </p>
 
 <br></br>
 <p align="center">
-<b>[Краткое название шага]</b><br/><br/>
-<img src="https://i.imgur.com/K71yaM2.png" alt="Step 6" width="80%" height="auto"/><br/><br/>
-[Пояснение: процесс завершен, что видит пользователь]
+<b>Purchase history Page</b><br/><br/>
+<img src="assets/Purchase-history.png" alt="Step 6" width="80%" height="auto"/><br/><br/>
+There are all purchase history of user all the time
 </p>
 
 <!-- Шаг 7 -->
