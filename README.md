@@ -65,4 +65,4 @@ There are all purchase history of user all the time
 After purchasing products, appears order page that shows us quantity and price of products
 </p>
 <br></br>
-<h4>You can find other screenshots in  [assets](./assets) folder</h4>
+<h4>You can find other screenshots in  [assets](assets) folder</h4>
