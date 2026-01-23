@@ -58,10 +58,11 @@ User can change own info in settings
 There are all purchase history of user all the time
 </p>
 
-<!-- Шаг 7 -->
-<p align="center">
-<b>[Краткое название шага]</b><br/><br/>
-<img src="https://i.imgur.com/AeZkvFQ.png" alt="Step 7" width="80%" height="auto"/><br/><br/>
-[Описание: результат на диске, что изменилось]
-</p>
 
+<p align="center">
+<b>Orders Page</b><br/><br/>
+<img src="assets/orders.png" alt="Step 7" width="80%" height="auto"/><br/><br/>
+After purchasing products, appears order page that shows us quantity and price of products
+</p>
+<br></br>
+<h4>You can find other screenshots in  [assets](./assets) folder</h4>
